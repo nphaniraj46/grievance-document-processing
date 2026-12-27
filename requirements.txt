@@ -1,0 +1,9 @@
+# Hosted entry point and common processing stack. See requirements-local.txt for FastAPI.
+streamlit>=1.52,<2
+opencv-python-headless>=4.11,<5
+numpy>=2.1,<3
+pillow>=11,<14
+pytesseract>=0.3.13,<1
+scikit-learn>=1.7,<2
+scipy>=1.15,<2
+pandas>=2.2,<4
